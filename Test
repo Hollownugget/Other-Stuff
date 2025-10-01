@@ -1,0 +1,20 @@
+function PrintRandom(Times, String, Bool){
+    let RandomText;
+    if (Times === undefined) {Times = 1}
+
+    for (let A = 0; A < Times; A += 1){
+        const Random = Math.random()
+        if (Bool === true) {RandomText = (", at " + Random)}
+
+        else {RandomText = ""}
+
+        if (Random > 0.75){
+            console.log(String + " I am above .75" + RandomText)}
+        else if (Random < 0.75 && Random > 0.5){
+            console.log(String + " I am in between 0.75 and 0.5" + RandomText)}
+        else{
+            console.log(String + " I am neither" + RandomText)}}
+    return "Finished.";
+}
+
+PrintRandom(2, "Lol,", true)
